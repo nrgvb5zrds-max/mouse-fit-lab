@@ -1,5 +1,5 @@
-/* MOUSE FIT LAB V3.0.0 */
-const CACHE='mouse-fit-lab-v3.0.0';const FILES=['./','./index.html','./style.css?v=3.0.0','./mice.js?v=3.0.0','./app.js?v=3.0.0','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+/* MOUSE FIT LAB V4.0.0 */
+const CACHE='mouse-fit-lab-v4.0.0';const FILES=['./','./index.html','./style.css?v=4.0.0','./mice.js?v=4.0.0','./app.js?v=4.0.0','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(FILES.map(p=>new Request(p,{cache:'reload'})));if(!self.registration.active)await self.skipWaiting();})()));
 self.addEventListener('message',e=>{if(e.data?.type==='SKIP_WAITING')self.skipWaiting();});
 self.addEventListener('activate',e=>e.waitUntil((async()=>{await self.clients.claim();for(const k of await caches.keys())if(k.startsWith('mouse-fit-lab-')&&k!==CACHE)await caches.delete(k);})()));
