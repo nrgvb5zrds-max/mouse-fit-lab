@@ -1,0 +1,8 @@
+import {researchRows,referenceSpecRows} from './v5-research.mjs';
+const $=id=>document.getElementById(id);let limit=30;
+try{
+ const response=await fetch('./v5-RESEARCH_PREVIEW.json');if(!response.ok)throw Error();const db=await response.json();const all=researchRows(db);
+ for(const brand of [...new Set(all.map(p=>p.brand))].sort()){const o=document.createElement('option');o.value=brand;o.textContent=brand;$('brand').append(o);}
+ function render(){const rows=researchRows(db,$('q').value,$('brand').value);$('count').textContent=`${rows.length}件 / ${all.length}件`;const out=$('results');out.replaceChildren();for(const p of rows.slice(0,limit)){const s=document.createElement('section');const h=document.createElement('h2');h.textContent=p.name;s.append(h);const status=document.createElement('p');status.textContent=p.researchStatus==='candidate_only'?'候補のみ・詳細未調査':p.eligibilityStatus==='unconfirmed'?'収録条件未確定':'調査済み候補・正式公開前';s.append(status);for(const [key,hint] of Object.entries(p.researchHints??{})){const line=document.createElement('p');line.textContent=`参考情報 ${key}: ${hint.value} / 出典: ${hint.source}`;s.append(line);}for(const spec of referenceSpecRows(p)){const line=document.createElement('p');line.textContent=`${spec.label}（参考${spec.conflict?'・資料間差異あり':''}）: ${spec.observations.map(o=>`${JSON.stringify(o.value)} / 出典: ${o.source}`).join(' | ')}`;s.append(line);}out.append(s);}$('more').hidden=rows.length<=limit;}
+ $('q').oninput=$('brand').onchange=()=>{limit=30;render()};$('more').onclick=()=>{limit+=30;render()};render();
+}catch{$('count').textContent='調査DBの読み込みに失敗しました。';$('more').hidden=true;}

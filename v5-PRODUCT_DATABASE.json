@@ -1,0 +1,9 @@
+{
+  "schema_version": "0.1-draft",
+  "db_version": "0.0.1-snapshot-draft",
+  "as_of": "2026-12-09",
+  "release_ready": false,
+  "note": "固定DB方式。検証済み公開製品なし。",
+  "products": [],
+  "shape_groups": []
+}

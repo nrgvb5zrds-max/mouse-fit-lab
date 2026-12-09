@@ -1,6 +1,5 @@
-/* MOUSE FIT LAB V4.0.0 */
-const CACHE='mouse-fit-lab-v4.0.0';const FILES=['./','./index.html','./style.css?v=4.0.0','./mice.js?v=4.0.0','./app.js?v=4.0.0','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
-self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(FILES.map(p=>new Request(p,{cache:'reload'})));if(!self.registration.active)await self.skipWaiting();})()));
-self.addEventListener('message',e=>{if(e.data?.type==='SKIP_WAITING')self.skipWaiting();});
-self.addEventListener('activate',e=>e.waitUntil((async()=>{await self.clients.claim();for(const k of await caches.keys())if(k.startsWith('mouse-fit-lab-')&&k!==CACHE)await caches.delete(k);})()));
-self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==self.location.origin)return;const u=new URL(e.request.url);if(!u.pathname.startsWith(new URL(self.registration.scope).pathname))return;if(e.request.mode==='navigate'){e.respondWith((async()=>{const c=await caches.open(CACHE);return (await c.match('./index.html'))||fetch(e.request);})());return;}e.respondWith((async()=>{const c=await caches.open(CACHE);return (await c.match(e.request))||fetch(e.request);})());});
+import {installShell,serveShell,cleanupShell} from './v5-offline.mjs';
+self.addEventListener('install',e=>e.waitUntil(installShell(caches,fetch,self.registration.scope)));
+// No skipWaiting: previous clients retain their worker until closed.
+self.addEventListener('activate',e=>e.waitUntil(cleanupShell(caches,self.registration.scope)));
+self.addEventListener('fetch',e=>{if(e.request.method==='GET')e.respondWith((async()=>await serveShell(caches,e.request,self.registration.scope)||fetch(e.request))());});

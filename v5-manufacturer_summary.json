@@ -1,0 +1,412 @@
+[
+  {
+    "brand": "Razer",
+    "candidates": 32,
+    "status": "部分確認"
+  },
+  {
+    "brand": "ATK",
+    "candidates": 23,
+    "status": "部分確認"
+  },
+  {
+    "brand": "Pulsar",
+    "candidates": 59,
+    "status": "部分確認"
+  },
+  {
+    "brand": "WLMOUSE",
+    "candidates": 18,
+    "status": "部分確認"
+  },
+  {
+    "brand": "CORSAIR",
+    "candidates": 30,
+    "status": "部分確認"
+  },
+  {
+    "brand": "Logitech / Logicool",
+    "candidates": 23,
+    "status": "部分確認"
+  },
+  {
+    "brand": "Endgame Gear",
+    "candidates": 14,
+    "status": "部分確認"
+  },
+  {
+    "brand": "G-Wolves",
+    "candidates": 25,
+    "status": "部分確認"
+  },
+  {
+    "brand": "ZOWIE",
+    "candidates": 16,
+    "status": "部分確認"
+  },
+  {
+    "brand": "Darmoshark",
+    "candidates": 21,
+    "status": "部分確認"
+  },
+  {
+    "brand": "LAMZU",
+    "candidates": 17,
+    "status": "部分確認"
+  },
+  {
+    "brand": "SteelSeries",
+    "candidates": 14,
+    "status": "部分確認"
+  },
+  {
+    "brand": "Finalmouse",
+    "candidates": 10,
+    "status": "部分確認"
+  },
+  {
+    "brand": "SCYROX",
+    "candidates": 4,
+    "status": "未調査"
+  },
+  {
+    "brand": "VAXEE",
+    "candidates": 11,
+    "status": "部分確認"
+  },
+  {
+    "brand": "ASUS",
+    "candidates": 21,
+    "status": "部分確認"
+  },
+  {
+    "brand": "Glorious",
+    "candidates": 31,
+    "status": "部分確認"
+  },
+  {
+    "brand": "MCHOSE",
+    "candidates": 19,
+    "status": "部分確認"
+  },
+  {
+    "brand": "Turtle Beach",
+    "candidates": 5,
+    "status": "部分確認"
+  },
+  {
+    "brand": "ATTACK SHARK",
+    "candidates": 13,
+    "status": "部分確認"
+  },
+  {
+    "brand": "Arbiter Studio",
+    "candidates": 2,
+    "status": "未調査"
+  },
+  {
+    "brand": "GravaStar",
+    "candidates": 5,
+    "status": "部分確認"
+  },
+  {
+    "brand": "HyperX",
+    "candidates": 4,
+    "status": "部分確認"
+  },
+  {
+    "brand": "IPI",
+    "candidates": 2,
+    "status": "未調査"
+  },
+  {
+    "brand": "Ninjutso",
+    "candidates": 4,
+    "status": "部分確認"
+  },
+  {
+    "brand": "PMM",
+    "candidates": 10,
+    "status": "部分確認"
+  },
+  {
+    "brand": "RAPOO",
+    "candidates": 18,
+    "status": "部分確認"
+  },
+  {
+    "brand": "STORIA",
+    "candidates": 2,
+    "status": "未調査"
+  },
+  {
+    "brand": "VXE",
+    "candidates": 10,
+    "status": "部分確認"
+  },
+  {
+    "brand": "AIM1",
+    "candidates": 1,
+    "status": "未調査"
+  },
+  {
+    "brand": "ARYE",
+    "candidates": 1,
+    "status": "未調査"
+  },
+  {
+    "brand": "Akko",
+    "candidates": 1,
+    "status": "未調査"
+  },
+  {
+    "brand": "Alienware",
+    "candidates": 1,
+    "status": "未調査"
+  },
+  {
+    "brand": "Angry Miao",
+    "candidates": 2,
+    "status": "未調査"
+  },
+  {
+    "brand": "CRDRAKO",
+    "candidates": 1,
+    "status": "未調査"
+  },
+  {
+    "brand": "EPOMAKER",
+    "candidates": 1,
+    "status": "未調査"
+  },
+  {
+    "brand": "HITSCAN",
+    "candidates": 3,
+    "status": "部分確認"
+  },
+  {
+    "brand": "KYSONA",
+    "candidates": 1,
+    "status": "未調査"
+  },
+  {
+    "brand": "Keychron",
+    "candidates": 17,
+    "status": "部分確認"
+  },
+  {
+    "brand": "MelGeek",
+    "candidates": 1,
+    "status": "未調査"
+  },
+  {
+    "brand": "Motospeed",
+    "candidates": 1,
+    "status": "未調査"
+  },
+  {
+    "brand": "Pwnage",
+    "candidates": 9,
+    "status": "部分確認"
+  },
+  {
+    "brand": "QPAD",
+    "candidates": 1,
+    "status": "未調査"
+  },
+  {
+    "brand": "RAWM",
+    "candidates": 1,
+    "status": "未調査"
+  },
+  {
+    "brand": "REDMAGIC",
+    "candidates": 1,
+    "status": "未調査"
+  },
+  {
+    "brand": "Sony",
+    "candidates": 1,
+    "status": "未調査"
+  },
+  {
+    "brand": "SoulTake",
+    "candidates": 1,
+    "status": "未調査"
+  },
+  {
+    "brand": "Teevolution",
+    "candidates": 2,
+    "status": "未調査"
+  },
+  {
+    "brand": "VARO",
+    "candidates": 1,
+    "status": "未調査"
+  },
+  {
+    "brand": "Waizowl",
+    "candidates": 8,
+    "status": "部分確認"
+  },
+  {
+    "brand": "Wallhack",
+    "candidates": 1,
+    "status": "未調査"
+  },
+  {
+    "brand": "XBAB Tech",
+    "candidates": 1,
+    "status": "未調査"
+  },
+  {
+    "brand": "Cooler Master",
+    "candidates": 7,
+    "status": "部分確認"
+  },
+  {
+    "brand": "CHERRY XTRFY",
+    "candidates": 20,
+    "status": "部分確認"
+  },
+  {
+    "brand": "ROCCAT",
+    "candidates": 13,
+    "status": "部分確認"
+  },
+  {
+    "brand": "Fnatic",
+    "candidates": 3,
+    "status": "部分確認"
+  },
+  {
+    "brand": "Fantech",
+    "candidates": 12,
+    "status": "部分確認"
+  },
+  {
+    "brand": "VGN",
+    "candidates": 3,
+    "status": "部分確認"
+  },
+  {
+    "brand": "AJAZZ",
+    "candidates": 10,
+    "status": "部分確認"
+  },
+  {
+    "brand": "DELUX",
+    "candidates": 23,
+    "status": "部分確認"
+  },
+  {
+    "brand": "Lemokey",
+    "candidates": 2,
+    "status": "部分確認"
+  },
+  {
+    "brand": "GAMDIAS",
+    "candidates": 4,
+    "status": "部分確認"
+  },
+  {
+    "brand": "Incott",
+    "candidates": 13,
+    "status": "部分確認"
+  },
+  {
+    "brand": "FURYCUBE",
+    "candidates": 15,
+    "status": "部分確認"
+  },
+  {
+    "brand": "Zaopin",
+    "candidates": 12,
+    "status": "部分確認"
+  },
+  {
+    "brand": "Thunderobot",
+    "candidates": 4,
+    "status": "部分確認"
+  },
+  {
+    "brand": "Mionix",
+    "candidates": 2,
+    "status": "部分確認"
+  },
+  {
+    "brand": "Deltaco Gaming",
+    "candidates": 3,
+    "status": "部分確認"
+  },
+  {
+    "brand": "Dareu",
+    "candidates": 27,
+    "status": "部分確認"
+  },
+  {
+    "brand": "Orbital Works",
+    "candidates": 1,
+    "status": "部分確認"
+  },
+  {
+    "brand": "VANCER",
+    "candidates": 4,
+    "status": "部分確認"
+  },
+  {
+    "brand": "Dark Project",
+    "candidates": 7,
+    "status": "部分確認"
+  },
+  {
+    "brand": "Genesis",
+    "candidates": 12,
+    "status": "部分確認"
+  },
+  {
+    "brand": "Trust",
+    "candidates": 16,
+    "status": "部分確認"
+  },
+  {
+    "brand": "8BitDo",
+    "candidates": 1,
+    "status": "部分確認"
+  },
+  {
+    "brand": "SyLical Gear",
+    "candidates": 1,
+    "status": "部分確認"
+  },
+  {
+    "brand": "be quiet!",
+    "candidates": 2,
+    "status": "部分確認"
+  },
+  {
+    "brand": "Dream Machines",
+    "candidates": 15,
+    "status": "部分確認"
+  },
+  {
+    "brand": "Atompalm",
+    "candidates": 2,
+    "status": "部分確認"
+  },
+  {
+    "brand": "Chilkey",
+    "candidates": 2,
+    "status": "部分確認"
+  },
+  {
+    "brand": "Dornfinger",
+    "candidates": 1,
+    "status": "部分確認"
+  },
+  {
+    "brand": "FineMax",
+    "candidates": 1,
+    "status": "部分確認"
+  }
+]
