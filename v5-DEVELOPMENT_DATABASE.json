@@ -7645,6 +7645,97 @@
       "width": 62,
       "height": 37,
       "eligibilityStatus": "unconfirmed"
+    },
+    {
+      "id": "ying",
+      "name": "WLMOUSE YING カーボン版",
+      "brand": "WLMOUSE",
+      "shapeGroup": "ying",
+      "shapeGroupProvisional": true,
+      "publication": false,
+      "eligibilityStatus": "unconfirmed",
+      "evidence": {
+        "weight": [
+          {
+            "value": 37,
+            "source": "https://kibushop.com/en/products/wlmouse-ying",
+            "checked_at": "2026-12-09"
+          }
+        ],
+        "length": [
+          {
+            "value": 119,
+            "source": "https://kibushop.com/en/products/wlmouse-ying",
+            "checked_at": "2026-12-09"
+          }
+        ],
+        "width": [
+          {
+            "value": 60,
+            "source": "https://kibushop.com/en/products/wlmouse-ying",
+            "checked_at": "2026-12-09"
+          }
+        ],
+        "height": [
+          {
+            "value": 37,
+            "source": "https://kibushop.com/en/products/wlmouse-ying",
+            "checked_at": "2026-12-09"
+          }
+        ],
+        "sensor": [
+          {
+            "value": "PAW3950 HS",
+            "source": "https://kibushop.com/en/products/wlmouse-ying",
+            "checked_at": "2026-12-09"
+          }
+        ],
+        "holes": [
+          {
+            "value": "none",
+            "source": "https://akiba-pc.watch.impress.co.jp/docs/parts_review/showcase/2039288.html",
+            "checked_at": "2026-12-09"
+          }
+        ],
+        "polling": [
+          {
+            "value": 8000,
+            "source": "https://kibushop.com/en/products/wlmouse-ying",
+            "checked_at": "2026-12-09"
+          }
+        ],
+        "dpi": [
+          {
+            "value": 30000,
+            "source": "https://kibushop.com/en/products/wlmouse-ying",
+            "checked_at": "2026-12-09"
+          }
+        ],
+        "switch": [
+          {
+            "value": "Omron Optical",
+            "source": "https://kibushop.com/en/products/wlmouse-ying",
+            "checked_at": "2026-12-09"
+          }
+        ],
+        "connection": [
+          {
+            "value": "wired, 2.4GHz",
+            "source": "https://kibushop.com/en/products/wlmouse-ying",
+            "checked_at": "2026-12-09"
+          }
+        ]
+      },
+      "weight": 37,
+      "length": 119,
+      "width": 60,
+      "height": 37,
+      "sensor": "PAW3950 HS",
+      "holes": "none",
+      "polling": 8000,
+      "dpi": 30000,
+      "switch": "Omron Optical",
+      "connection": "wired, 2.4GHz"
     }
   ],
   "note": "Prior evidence only; not independently reverified. Provisional groups; conflicting values omitted. No public loader integration."
